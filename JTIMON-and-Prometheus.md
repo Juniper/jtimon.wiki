@@ -79,4 +79,4 @@ If JTIMON does not find mapping/alias, it would use the names of the path as rec
 
 Below is from my run.
 
-![JTIMON-Prometheus](https://github.com/nileshsimaria/jtimon/blob/master/prom.png)
+![JTIMON-Prometheus](https://github.com/Juniper/jtimon/blob/master/prom.png)
