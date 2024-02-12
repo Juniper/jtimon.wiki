@@ -120,3 +120,16 @@ In 17.2X, Junos has a feature using which collector will pass username and passw
 
 true means use metadata and false means use existing LoginCheck(). The default is Meta false.
 
+## CERTS with SAN
+
+Go version 1.15 onwards, certs require SAN. To generate certs with SAN, follow the sample procedure 'howto-certs-san/x.509-certs-with-san'. You can see the Makefile that generates certs with SAN. Please update values ca/ca.cnf, client/client.cnf, and router/router.cnf as you see fit.
+
+```
+$ make read-router-crt | grep -A 1 Subject
+        Subject: C=US, ST=California, L=Sunnyvale, OU=Engineering, CN=router
+        Subject Public Key Info:
+            Public Key Algorithm: rsaEncryption
+--
+            X509v3 Subject Alternative Name:
+                DNS:router, DNS:router.englab.juniper.net, DNS:*.juniper.net
+```
